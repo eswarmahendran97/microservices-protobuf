@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_multiple_files=true;
+option java_package="com.walmart.serverService.generated";
+option java_outer_classname = "ServerConnection";
+
+package server;
+
+service ServerService {
+  rpc GetByName (ServerNameRequest) returns (ServerNameResponse) {}
+}
+
+message ServerNameRequest {
+  string name = 1;
+}
+
+message ServerNameResponse {
+  string name = 1;
+}

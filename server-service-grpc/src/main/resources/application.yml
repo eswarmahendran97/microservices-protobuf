@@ -1,0 +1,6 @@
+spring.application.name: server-service-grpc
+spring.output.ansi.enabled: always
+
+grpc:
+    server:
+        path: /hrc
